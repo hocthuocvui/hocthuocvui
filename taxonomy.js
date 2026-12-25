@@ -8,11 +8,11 @@ const TEXTBOOK_CLASSES=[
  ['hoa-dom','Thuốc hóa đờm, chỉ khái, bình suyễn',7,103,[['dom-han','Ôn hóa đờm hàn','Hóa đờm hàn'],['dom-nhiet','Thanh hóa đờm nhiệt','Hóa đờm nhiệt'],['on-phe','Ôn Phế chỉ khái'],['thanh-phe','Thanh Phế chỉ khái'],['binh-suyen','Bình suyễn']]],
  ['binh-can','Thuốc bình Can tức phong, an thần, khai khiếu',8,116,[['tuc-phong','Bình Can tức phong'],['duong-tam','Dưỡng Tâm an thần'],['trong-tran','Trọng trấn an thần'],['khai-khieu','Phương hương khai khiếu','Khai khiếu']]],
  ['ly-khi','Thuốc lý khí',9,131,[['hanh-khi','Hành khí giải uất','Hành khí'],['giang-khi','Giáng khí'],['thong-khi','Thông khí khai khiếu']],[['Bổ khí','bo-duong','bo-khi']]],
- ['ly-huyet','Thuốc lý huyết',10,141,[['hoat-huyet','Hoạt huyết'],['pha-huyet','Phá huyết'],['chi-huyet','Chỉ huyết']],[['Bổ huyết','bo-duong','bo-huyet']]],
+ ['ly-huyet','Thuốc lý huyết',10,141,[['hoat-huyet','Hoạt huyết'],['pha-huyet','Phá huyết'],['khu-u-chi-huyet','Khử ứ chỉ huyết'],['luong-huyet-chi-huyet','Lương huyết chỉ huyết']],[['Bổ huyết','bo-duong','bo-huyet']]],
  ['loi-thuy','Thuốc lợi thủy, trục thủy',11,160,[['loi-thuy','Lợi thủy','Lợi thấp'],['truc-thuy','Trục thủy']]],
  ['tru-thap','Thuốc trừ thấp',12,172,[['khu-phong','Trừ phong thắng thấp','Khu phong trừ thấp','Khử phong thấp'],['hoa-thap','Hóa thấp hòa Vị','Hóa thấp tỉnh Tỳ','Phương hương hóa thấp']]],
  ['tieu-dao','Thuốc tiêu đạo',13,186,[]],
- ['ta-ha','Thuốc tả hạ',14,190,[['cong-ha','Công hạ'],['nhuan-ha','Nhuận hạ']],[['Trục thủy','loi-thuy','truc-thuy']]],
+ ['ta-ha','Thuốc tả hạ',14,190,[['han-ha','Hàn hạ'],['on-ha','Ôn hạ'],['nhuan-ha','Nhuận hạ']],[['Trục thủy','loi-thuy','truc-thuy']]],
  ['co-sap','Thuốc cố sáp',15,197,[['liem-han','Cố biểu liễm hãn'],['sap-nieu','Cố tinh sáp niệu'],['chi-ta','Sáp trường chỉ tả']]],
  ['bo-duong','Thuốc bổ dưỡng',16,207,[['bo-khi','Bổ khí'],['bo-duong','Bổ dương'],['bo-huyet','Bổ huyết'],['bo-am','Bổ âm']]],
  ['tru-giun','Thuốc trừ giun sán',17,229,[]],
@@ -33,6 +33,7 @@ const TEXTBOOK_BOOK_NAMES=[
 ];
 function textbookKey(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim().replace(/^thuoc /,'')}
 function textbookClass(h){
+ if(h.book?.paths?.length&&(!h.bookGroupOverride))return h.book.paths[0];
  const k=textbookKey(h.group),n=textbookKey(h.name),raw=String(h.group||'').toLowerCase().normalize('NFC').trim().replace(/^thuốc /,'');
  // Specific labels entered by the student take precedence.
  for(const c of TEXTBOOK_CLASSES)for(const a of c[4])if(a.slice(1).some(x=>textbookKey(x)===k)&&!(c[0]==='bo-duong'&&a[0]==='bo-duong'&&raw!=='bổ dương'))return c[0]==='giai-bieu'&&a[0]==='phong-thap'?['tru-thap','khu-phong']:[c[0],a[0]];
@@ -54,10 +55,10 @@ function textbookCards(list){
  return '<p class="textbook-result-count">'+list.length+' vị thuốc</p><div class="grid">'+list.map(h=>card(h,true)).join('')+'</div>'+(!list.length?'<div class="emptymsg">Chưa có vị thuốc phù hợp. Bà có thể thêm thuốc hoặc kiểm tra tài liệu đã đồng bộ.</div>':'');
 }
 function textbookResults(){
- const {main,sub,c}=textbookLocation(),entries=state.herbs.map(h=>({h,path:textbookClass(h)}));
- let scoped=entries.filter(x=>!main||x.path[0]===main).filter(x=>!sub||x.path[1]===sub);
+ const {main,sub,c}=textbookLocation(),pool=state.herbs.filter(h=>!libraryStudyOnly||bookStudyActive(h)),entries=pool.flatMap(h=>(h.book?.paths?.length&&!h.bookGroupOverride?h.book.paths:[textbookClass(h)]).map(path=>({h,path})));
+ let scoped=entries.filter(x=>!main||x.path[0]===main).filter(x=>!sub||x.path[1]===sub);scoped=[...new Map(scoped.map(x=>[x.h.id,x])).values()];
  if(search.trim()){
-  const q=norm(search);return textbookCards(scoped.filter(x=>norm([x.h.name,x.h.group,x.h.part,x.h.uses,x.h.mnemonic,textbookLabel(x.h),TEXTBOOK_CLASSES.find(c=>c[0]===x.path[0])?.[1]].join(' ')).includes(q)).map(x=>x.h));
+  const q=norm(search);return textbookCards(scoped.filter(x=>norm([x.h.name,x.h.group,x.h.part,x.h.uses,x.h.mnemonic,x.h.scientific,x.h.book?.scientific,textbookLabel(x.h),TEXTBOOK_CLASSES.find(c=>c[0]===x.path[0])?.[1]].join(' ')).includes(q)).map(x=>x.h));
  }
  if(!main){
   let folders=TEXTBOOK_CLASSES.map(c=>textbookTile(textbookURL(c[0]),c[1],'Bài '+c[2]+' · trang '+c[3]+(c[4].length?' · '+(c[4].length+(c[5]?.length||0)-(c[0]==='giai-bieu'?1:0))+' phân nhóm':''),entries.filter(x=>x.path[0]===c[0]).length+' vị'));
@@ -77,5 +78,5 @@ function textbookResults(){
 function textbookLibrary(){
  const {main,sub,c}=textbookLocation(),a=c?.[4].find(a=>a[0]===sub),heading=sub?(a?.[1]||'Chưa phân nhóm nhỏ'):main?(c?.[1]||'Chưa phân nhóm'):'Kho dược liệu';
  const crumb=main?'<div class="lesson-breadcrumb"><a href="#library">Kho dược liệu</a> / '+(sub?'<a href="'+textbookURL(main)+'">'+esc(c?.[1]||'Chưa phân nhóm')+'</a> / '+esc(heading):esc(heading))+'</div>':'';
- return crumb+title(esc(heading),main?(c?'Bài '+c[2]+' · Giáo trình Thuốc Y học cổ truyền · trang '+c[3]:'Các vị thuốc cần bổ sung phân loại.'):'Phân loại theo giáo trình Thuốc Y học cổ truyền, Tập 1 – Đại học Y Dược TP.HCM.')+'<div class="toolbar textbook-toolbar"><input id="search" placeholder="'+(main?'Tìm trong nhóm này...':'Tìm bất kỳ vị thuốc hoặc nhóm thuốc...')+'" value="'+esc(search)+'" aria-label="Tìm thuốc"><button class="primary" onclick="editHerb()">＋ Thêm thuốc</button></div><div id="libresults"></div>';
+ return crumb+title(esc(heading),main?(c?'Bài '+c[2]+' · Giáo trình Thuốc Y học cổ truyền · trang '+c[3]:'Các vị thuốc cần bổ sung phân loại.'):'Phân loại theo giáo trình Thuốc Y học cổ truyền, Tập 1 – Đại học Y Dược TP.HCM.')+'<div class="book-library-toggle"><button class="'+(!libraryStudyOnly?'primary':'secondary')+'" onclick="libraryStudyOnly=false;render()">Tất cả vị thuốc · '+state.herbs.length+'</button><button class="'+(libraryStudyOnly?'primary':'secondary')+'" onclick="libraryStudyOnly=true;render()">Đang học · '+state.herbs.filter(bookStudyActive).length+'</button></div><div class="toolbar textbook-toolbar"><input id="search" placeholder="'+(main?'Tìm trong nhóm này...':'Tìm bất kỳ vị thuốc hoặc nhóm thuốc...')+'" value="'+esc(search)+'" aria-label="Tìm thuốc"><button class="primary" onclick="editHerb()">＋ Thêm thuốc</button></div><div id="libresults"></div>';
 }

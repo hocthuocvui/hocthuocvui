@@ -143,3 +143,5 @@ header button[hidden]{display:none!important}
 .textbook-toolbar input{flex:1;min-width:0}
 .textbook-result-count{margin:10px 0 14px}
 @media(max-width:780px){.textbook-folders{grid-template-columns:1fr}.textbook-folder{min-height:80px}}
+
+.book-library-toggle{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.book-card-status{display:block;font-size:12px;color:var(--muted);margin:0 0 10px}.book-source-panel summary{cursor:pointer;font-weight:700}.book-source-panel .notice{margin-top:14px}.book-source-panel .datafield{overflow-wrap:anywhere}

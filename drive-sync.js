@@ -12,7 +12,7 @@ function driveSyncMerge(data,payload){
   for(const row of payload.herbs){
     if(!row||typeof row.name!=='string'||!norm(row.name)||seen.has(norm(row.name)))continue;
     const key=norm(row.name);seen.add(key);
-    const matches=data.herbs.filter(h=>norm(h.name)===key);
+    const matches=data.herbs.filter(h=>bookNameKey(h.name)===bookNameKey(row.name));
     if(matches.length>1){conflicts.push({name:row.name,field:'Tên vị thuốc',value:'Có nhiều bản ghi trùng tên'});continue;}
     let h=matches[0];
     if(!h&&meta.applied[key])continue; // A previously synced herb was removed or renamed locally.
@@ -27,7 +27,7 @@ function driveSyncMerge(data,payload){
       if(typeof row[field]!=='string'||!row[field].trim())continue;
       const value=row[field].trim(),local=String(h[field]??'');
       if(local===value){previous[field]=value;continue;}
-      if(!local.trim()&&!(field in previous)||local===previous[field]){
+      if(!local.trim()&&!(field in previous)||local===previous[field]||(h.studyEnabled===false&&h.book&&(field==='group'?local===bookGroupName(h.book.paths):local===h.book[field]))){
         h[field]=value;previous[field]=value;touched=true;changed++;
       }else if(norm(local)!==norm(value)){
         conflicts.push({name:h.name,field:fields[field]||'Nhóm thuốc',value});
@@ -43,6 +43,7 @@ function driveSyncMerge(data,payload){
       }
       previous.images=[...prior];
     }
+    if(h.studyEnabled===false&&h.images?.length&&Array.isArray(row.images)&&row.images.length)h.studyEnabled=true;
     if(touched&&typeof row.source==='string'&&row.source.trim()){
       const label='Ghi chú học tập Drive: '+row.source.trim();
       if(!String(h.source??'').split('\n').includes(label))h.source=[h.source,label].filter(Boolean).join('\n');
