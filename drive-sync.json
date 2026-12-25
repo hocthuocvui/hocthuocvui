@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-25T08:48:00Z",
+  "sources": [
+    {
+      "id": "1QSawF1R23hbF6VHQlLge_vvznnSw9-xGeFwm-lbASus",
+      "title": "BỔ DƯỠNG",
+      "modifiedTime": "2026-12-25T08:18:05.830Z"
+    },
+    {
+      "id": "1o4vzxr_gk_sGxyvEpdt2p1c_ZlY3lR4j5_XZInkWYVo",
+      "title": "THANH NHIỆT",
+      "modifiedTime": "2026-12-24T10:25:43.126Z"
+    },
+    {
+      "id": "1uCSDj_JnQZJsSr0SzqllrXwsH2Hu2YjFjNqLwCEt-IA",
+      "title": "LÝ HUYẾT",
+      "modifiedTime": "2026-12-24T10:07:55.021Z"
+    }
+  ],
+  "herbs": [
+    {
+      "name": "Phá cố chỉ",
+      "source": "BỔ DƯỠNG",
+      "group": "Bổ dương",
+      "part": "Quả",
+      "taste": "Cay, đắng, ấm",
+      "meridian": "Thận, Tỳ, Tâm bào",
+      "mnemonic": "Ích trí nhân tương tư Phá cố chỉ vì Phá cố chỉ có thêm Tâm bào."
+    },
+    {
+      "name": "Ích trí nhân",
+      "source": "BỔ DƯỠNG",
+      "group": "Bổ dương",
+      "part": "Quả",
+      "taste": "Cay, ấm",
+      "recognition": "Nhìn giống Thảo quả mini",
+      "mnemonic": "Ích trí nhân tương tư Phá cố chỉ vì Phá cố chỉ có thêm Tâm bào."
+    },
+    {
+      "name": "Câu kỷ tử",
+      "source": "BỔ DƯỠNG",
+      "part": "Quả",
+      "taste": "Ngọt, bình",
+      "meridian": "Can, Thận, Phế",
+      "uses": "Bổ Can; thanh Can minh mục; bổ Thận ích tinh; bổ Phế",
+      "mnemonic": "Quả Câu kỷ tử chia tay hạt Thỏ ty tử vì Kỷ tử có Phế, Ty tử có Tỳ."
+    },
+    {
+      "name": "Thỏ ty tử",
+      "source": "BỔ DƯỠNG",
+      "group": "Bổ dương",
+      "part": "Hạt",
+      "taste": "Ngọt, ấm",
+      "meridian": "Can, Thận, Tỳ",
+      "uses": "Bổ Thận cố tinh; kiện Tỳ chỉ tả; thanh Can minh mục",
+      "mnemonic": "Quả Câu kỷ tử chia tay hạt Thỏ ty tử vì Kỷ tử có Phế, Ty tử có Tỳ."
+    },
+    {
+      "name": "Ba kích",
+      "source": "BỔ DƯỠNG",
+      "part": "Rễ",
+      "taste": "Cay, ngọt, ấm",
+      "meridian": "Thận",
+      "uses": "Mạnh gân cốt, trừ phong thấp; bổ Thận tráng dương"
+    },
+    {
+      "name": "Cẩu tích",
+      "source": "BỔ DƯỠNG",
+      "part": "Thân rễ",
+      "taste": "Đắng, ngọt, ấm",
+      "meridian": "Can, Thận",
+      "uses": "Mạnh gân cốt; trừ phong thấp; bổ Can Thận"
+    },
+    {
+      "name": "Dâm dương hoắc",
+      "source": "BỔ DƯỠNG",
+      "group": "Bổ dương",
+      "part": "Lá",
+      "taste": "Cay, ấm",
+      "meridian": "Can, Thận",
+      "uses": "Bổ Thận dương; mạnh gân cốt; trừ phong thấp; bổ Can Thận"
+    },
+    {
+      "name": "Cốt toái bổ",
+      "source": "BỔ DƯỠNG",
+      "part": "Thân rễ",
+      "taste": "Đắng, ấm",
+      "meridian": "Can, Thận",
+      "uses": "Bổ Can Thận; mạnh gân cốt; trừ phong thấp; liền xương; chỉ thống; chỉ huyết",
+      "mnemonic": "Cốt là xương, toái là vỡ, bổ là bồi bổ. Xương vỡ thì đau và chảy máu: liên tưởng liền xương, chỉ thống, chỉ huyết."
+    },
+    {
+      "name": "Đỗ trọng",
+      "source": "BỔ DƯỠNG",
+      "part": "Vỏ thân",
+      "meridian": "Can, Thận",
+      "uses": "Bổ Can Thận; mạnh gân cốt; trừ phong thấp"
+    },
+    {
+      "name": "Bạch biển đậu",
+      "source": "BỔ DƯỠNG",
+      "part": "Hạt",
+      "taste": "Ngọt, ấm",
+      "meridian": "Tỳ, Vị",
+      "uses": "Kiện Tỳ hòa trung; giải độc; sinh tân",
+      "mnemonic": "Liên tưởng chè đậu trắng: bổ bụng, giải độc, hết khát."
+    },
+    {
+      "name": "Hoàng kỳ",
+      "source": "BỔ DƯỠNG",
+      "part": "Rễ",
+      "taste": "Ngọt, ấm",
+      "meridian": "Phế, Tỳ",
+      "uses": "Ích khí, ích Phế; kiện Tỳ hòa trung; lợi tiểu; bài nùng, chỉ thống, sinh cơ; tiêu độc",
+      "mnemonic": "Bổ khí nhớ Phế; kỳ gần âm Tỳ."
+    },
+    {
+      "name": "Đảng sâm",
+      "source": "BỔ DƯỠNG",
+      "part": "Rễ",
+      "taste": "Ngọt, bình",
+      "meridian": "Tỳ, Phế",
+      "uses": "Lợi tiểu; kiện Tỳ hòa trung; ích khí, ích Phế"
+    },
+    {
+      "name": "Hoài sơn",
+      "source": "BỔ DƯỠNG",
+      "part": "Rễ củ",
+      "taste": "Ngọt, bình",
+      "uses": "Bổ Thận sáp tinh; bổ Tỳ chỉ tả; ích khí, ích Phế"
+    },
+    {
+      "name": "Kim ngân hoa",
+      "source": "THANH NHIỆT",
+      "part": "Nụ hoa",
+      "recognition": "Hoa lúc đầu trắng, sau chuyển vàng",
+      "mnemonic": "Kim Ngân như tiền: ngọt, lạnh; cho tiền thấy vui (Tâm)."
+    },
+    {
+      "name": "Liên kiều",
+      "source": "THANH NHIỆT",
+      "part": "Quả",
+      "recognition": "Quả có hình dạng tách làm đôi",
+      "mnemonic": "Liên kiều như cây cầu, chữ Liên liên tưởng Tâm; cầu hình chữ Y liên tưởng Tam Tiêu."
+    },
+    {
+      "name": "Diệp hạ châu",
+      "source": "THANH NHIỆT",
+      "part": "Toàn thân",
+      "taste": "Ngọt, mát",
+      "meridian": "Can, Phế",
+      "uses": "Thông huyết; lợi niệu",
+      "mnemonic": "Diệp xanh liên tưởng Can; châu trắng liên tưởng Phế."
+    },
+    {
+      "name": "Thổ phục linh",
+      "source": "THANH NHIỆT",
+      "part": "Thân rễ",
+      "taste": "Ngọt, nhạt, bình",
+      "meridian": "Vị, Can",
+      "uses": "Lợi gân cốt; lợi niệu; khử phong thấp",
+      "mnemonic": "Thổ là đất, gợi Vị; linh là dẫn nước dư thừa."
+    }
+  ]
+}
