@@ -126,3 +126,5 @@ header button[hidden]{display:none!important}
 .station-group-option:focus-within,.station-all:focus-within{outline:2px solid var(--rose);outline-offset:2px}
 .station-empty{font-size:13px;color:var(--dark)!important}
 @media(max-width:600px){.station-group-grid{grid-template-columns:1fr}}
+
+.brand{font-size:21px}.brand .logo{flex-shrink:0}.module-welcome h1{overflow-wrap:break-word}
