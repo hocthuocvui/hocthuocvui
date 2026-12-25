@@ -90,7 +90,7 @@ header button[hidden]{display:none!important}
 .module-welcome-samples{display:flex;gap:6px;flex-shrink:0;padding:12px 10px;align-items:center}
 .module-welcome-samples img{width:82px;height:110px;object-fit:contain;background:#fff;padding:5px;border-radius:10px;box-shadow:0 6px 14px #7b40552a;transform:rotate(-9deg)}
 .module-welcome-samples img+img{transform:rotate(9deg)}
-.module-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding-top:10px}
+.module-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding-top:10px}
 .module-folder{position:relative;display:flex;flex-direction:column;align-items:flex-start;padding:24px 22px 18px;min-width:0;background:#fff;border:1px solid #eacbd8;border-radius:0 16px 16px 16px;box-shadow:var(--shadow);transition:background .2s,transform .2s}
 .folder-tab{position:absolute;left:-1px;top:-14px;width:90px;height:15px;border:1px solid #eacbd8;border-bottom:0;border-radius:10px 12px 0 0;background:#fce6ef}
 .module-folder:hover{background:#fff6f9;transform:translateY(-2px)}

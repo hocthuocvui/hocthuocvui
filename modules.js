@@ -1,5 +1,5 @@
 'use strict';
-// Three main learning folders, each with nested pages. Legacy hashes still work.
+// Two main learning folders, each with nested pages.
 const MODULES=[
  {id:'thuoc',name:'Thuốc YHCT',icon:'✿',image:'images/Anh_17.jpg',description:'Nhận diện, học lý thuyết và luyện thi thực hành dược liệu.',items:[
    ['library','▤','Kho dược liệu','Hồ sơ từng vị thuốc, ảnh mẫu, nhóm công dụng.'],
@@ -13,13 +13,9 @@ const MODULES=[
  {id:'phuong-te',name:'Phương tễ',icon:'▤',description:'Học các bài thuốc, thành phần và cách phối ngũ.',items:[
    ['formulas','▤','Kho phương tễ','Tra cứu từng bài thuốc và liên kết với dược liệu.'],
    ['formulagroups','◫','Nhóm công dụng','Học các phương thuốc theo nhóm và phân nhóm công dụng.']
- ]},
- {id:'kho-thuoc',name:'Kho thuốc',icon:'▥',description:'Thư mục Thuốc Nam và Thuốc Bắc, phân loại theo nhóm chính và nhóm nhỏ.',items:[
-   ['nam','✿','Thuốc Nam','Ảnh dược liệu và nhóm công dụng theo thuốc Nam.'],
-   ['bac','▤','Thuốc Bắc','Ảnh dược liệu và nhóm công dụng theo thuốc Bắc.']
  ]}
 ];
-function moduleParent(p){const leaf=p==='herb'||p==='herbgroup'?'library':p==='formula'?'formulas':p==='formulagroup'?'formulagroups':p==='catalogpending'?'kho-thuoc':p;return {leaf,module:MODULES.find(m=>m.id===leaf||m.items.some(t=>t[0]===leaf))}}
+function moduleParent(p){const leaf=p==='herb'||p==='herbgroup'?'library':p==='formula'?'formulas':p==='formulagroup'?'formulagroups':p;return {leaf,module:MODULES.find(m=>m.id===leaf||m.items.some(t=>t[0]===leaf))}}
 function renderNavigation(){
  const {leaf,module}=moduleParent(page);
  const name=page==='herb'?'Bài học vị thuốc':page==='herbgroup'?'Tổng quan nhóm thuốc':page==='formula'?'Bài phương tễ':page==='formulagroup'?'Nhóm phương tễ':module?.items.find(t=>t[0]===leaf)?.[2]||module?.name||nav.find(n=>n[0]===page)?.[2]||'Tổng quan';
@@ -28,7 +24,7 @@ function renderNavigation(){
  const btn=$('#headerAction');if(module?.id==='phuong-te'){btn.textContent='＋ Thêm phương thuốc';btn.onclick=()=>editFormula();btn.hidden=false}else if(['stats','settings'].includes(page)){btn.hidden=true}else{btn.textContent='＋ Thêm vị thuốc';btn.onclick=()=>editHerb();btn.hidden=false}
 }
 function submoduleTiles(m){return '<div class="module-tiles">'+m.items.map(([id,ico,t,d])=>'<a class="module-tile" href="#'+id+'"><span class="module-tile-icon">'+ico+'</span><div><h3>'+esc(t)+'</h3><p>'+esc(d)+'</p></div></a>').join('')+'</div>'}
-function modulePage(id){const m=MODULES.find(m=>m.id===id);return '<div class="lesson-breadcrumb"><a href="#home">Tổng quan</a> / '+esc(m.name)+'</div><div class="module-heading"><span class="module-heading-icon">'+m.icon+'</span><div><h2>'+esc(m.name)+'</h2><p>'+esc(m.description)+'</p></div></div>'+submoduleTiles(m)+(id==='thuoc'?statCards():id==='kho-thuoc'?catalogPendingCard():'')}
+function modulePage(id){const m=MODULES.find(m=>m.id===id);return '<div class="lesson-breadcrumb"><a href="#home">Tổng quan</a> / '+esc(m.name)+'</div><div class="module-heading"><span class="module-heading-icon">'+m.icon+'</span><div><h2>'+esc(m.name)+'</h2><p>'+esc(m.description)+'</p></div></div>'+submoduleTiles(m)+(id==='thuoc'?statCards():'')}
 function moduleHome(){
  return '<div class="module-welcome"><div><h1>Bản Thảo của Ngọc</h1><p>Chọn học phần để tiếp tục ôn tập.</p></div><div class="module-welcome-samples"><img src="images/Anh_17.jpg" alt="Mẫu lá"><img src="images/Anh_09.jpg" alt="Mẫu rễ cắt lát"></div></div><div class="module-cards">'+MODULES.map(m=>'<a class="module-folder" href="#'+m.id+'"><span class="folder-tab"></span><span class="folder-icon">'+m.icon+'</span><h2>'+esc(m.name)+'</h2><p>'+esc(m.description)+'</p><div class="folder-items">'+m.items.slice(0,4).map(i=>'<span>'+esc(i[2])+'</span>').join('')+(m.items.length>4?'<span>+ '+(m.items.length-4)+' mục</span>':'')+'</div><span class="folder-open">Mở học phần</span></a>').join('')+'</div><h2 class="module-progress-title">Tiến độ của Ngọc</h2>'+statCards();
 }
