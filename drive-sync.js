@@ -8,7 +8,7 @@ function driveSyncMerge(data,payload){
   if(meta.revision===payload.updatedAt)return false;
   if(meta.revision&&Date.parse(meta.revision)>Date.parse(payload.updatedAt))return false;
   const conflicts=[], seen=new Set();
-  let added=0,changed=0;
+  let added=0,changed=0,photosAdded=0;
   for(const row of payload.herbs){
     if(!row||typeof row.name!=='string'||!norm(row.name)||seen.has(norm(row.name)))continue;
     const key=norm(row.name);seen.add(key);
@@ -33,12 +33,22 @@ function driveSyncMerge(data,payload){
         conflicts.push({name:h.name,field:fields[field]||'Nhóm thuốc',value});
       }
     }
+    if(Array.isArray(row.images)){
+      h.images=Array.isArray(h.images)?h.images:[];
+      const prior=new Set(Array.isArray(previous.images)?previous.images:[]);
+      for(const src of row.images){
+        if(typeof src!=='string'||!/^images\/drive-sync\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp)$/i.test(src))continue;
+        if(!prior.has(src)&&!h.images.includes(src)){h.images.push(src);photosAdded++;touched=true;}
+        prior.add(src);
+      }
+      previous.images=[...prior];
+    }
     if(touched&&typeof row.source==='string'&&row.source.trim()){
       const label='Ghi chú học tập Drive: '+row.source.trim();
       if(!String(h.source??'').split('\n').includes(label))h.source=[h.source,label].filter(Boolean).join('\n');
     }
   }
-  Object.assign(meta,{revision:payload.updatedAt,conflicts,added,changed});
+  Object.assign(meta,{revision:payload.updatedAt,conflicts,added,changed,photosAdded});
   return true;
 }
 async function driveSyncRefresh(manual=false){
@@ -58,5 +68,5 @@ async function driveSyncRefresh(manual=false){
 function driveSyncPanel(){
   const m=state.driveSync||{},date=m.revision?new Date(m.revision).toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'}):'Chưa nhận dữ liệu';
   const pending=m.conflicts||[];
-  return '<div class="panel"><h3>Đồng bộ Google Drive</h3><p>Tài liệu được kiểm tra mỗi giờ. Bản cập nhật được tải khi mở web hoặc mỗi giờ nếu đang mở. Ảnh, tiến độ và nội dung bà tự chỉnh không bị ghi đè.</p><p><b>Bản dữ liệu:</b> '+esc(date)+'</p>'+(driveSyncError?'<p>'+esc(driveSyncError)+'</p>':'')+'<div class="actions"><button class="primary" onclick="driveSyncRefresh(true)">⟳ Kiểm tra cập nhật</button></div>'+(pending.length?'<details><summary>'+pending.length+' mục khác với dữ liệu đang lưu (giữ bản của bà)</summary><ul>'+pending.map(c=>'<li><b>'+esc(c.name)+' · '+esc(c.field)+'</b>: '+esc(c.value)+'</li>').join('')+'</ul><p>Vào kho dược liệu để chỉnh thủ công nếu muốn dùng nội dung mới.</p></details>':'')+'</div>';
+  return '<div class="panel"><h3>Đồng bộ Google Drive</h3><p>Tài liệu được kiểm tra mỗi giờ. Bản cập nhật được tải khi mở web hoặc mỗi giờ nếu đang mở. Ảnh mẫu mới có tên vị thuốc rõ ràng sẽ được thêm vào kho. Ảnh cũ, tiến độ và nội dung bà tự chỉnh không bị ghi đè.</p><p><b>Bản dữ liệu:</b> '+esc(date)+'</p><p><b>Ảnh mới trong bản này:</b> '+esc(m.photosAdded??0)+'</p>'+(driveSyncError?'<p>'+esc(driveSyncError)+'</p>':'')+'<div class="actions"><button class="primary" onclick="driveSyncRefresh(true)">⟳ Kiểm tra cập nhật</button></div>'+(pending.length?'<details><summary>'+pending.length+' mục khác với dữ liệu đang lưu (giữ bản của bà)</summary><ul>'+pending.map(c=>'<li><b>'+esc(c.name)+' · '+esc(c.field)+'</b>: '+esc(c.value)+'</li>').join('')+'</ul><p>Vào kho dược liệu để chỉnh thủ công nếu muốn dùng nội dung mới.</p></details>':'')+'</div>';
 }
