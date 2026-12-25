@@ -128,3 +128,18 @@ header button[hidden]{display:none!important}
 @media(max-width:600px){.station-group-grid{grid-template-columns:1fr}}
 
 .brand{font-size:21px}.brand .logo{flex-shrink:0}.module-welcome h1{overflow-wrap:break-word}
+
+/* Textbook library: nested, touch-friendly folders */
+.textbook-folders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 24px}
+.textbook-folder{display:flex;align-items:center;gap:12px;min-height:94px;padding:16px;border:1px solid var(--line);background:#fff;border-radius:14px;color:var(--dark);text-decoration:none!important;transition:background .15s,border-color .15s;min-width:0}
+.textbook-folder:hover,.textbook-folder:focus-visible{background:#fff4f7;border-color:#d4a0b6;outline:none}
+.textbook-folder:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+.textbook-folder-icon{display:grid;place-items:center;flex:0 0 40px;height:40px;border-radius:11px;background:#f9e5ed;color:var(--rose);font-size:23px}
+.textbook-folder-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px;overflow-wrap:anywhere}
+.textbook-folder-text strong{font-size:15px;line-height:1.4}
+.textbook-folder-text small{color:var(--muted);font-size:12px;line-height:1.4}
+.textbook-folder-count{font-size:12px;white-space:nowrap;color:var(--rose);font-weight:700}
+.textbook-folder-count span{font-size:20px;margin-left:4px;vertical-align:-1px}
+.textbook-toolbar input{flex:1;min-width:0}
+.textbook-result-count{margin:10px 0 14px}
+@media(max-width:780px){.textbook-folders{grid-template-columns:1fr}.textbook-folder{min-height:80px}}
