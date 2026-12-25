@@ -46,7 +46,7 @@ function textbookClass(h){
 }
 function textbookURL(main='',sub=''){return '#library'+(main?'/'+encodeURIComponent(main):'')+(sub?'/'+encodeURIComponent(sub):'')}
 function textbookGroupLabels(){return [...new Set(TEXTBOOK_CLASSES.flatMap(c=>[c[1],...c[4].map(a=>a[1])]))]}
-function textbookLabel(h){let [m,s]=textbookClass(h),c=TEXTBOOK_CLASSES.find(c=>c[0]===m),a=c?.[4].find(a=>a[0]===s);return a?.[1]||(s==='chua-ro'?'Chưa phân nhóm nhỏ':c?.[1]||'Chưa phân nhóm')}
+function textbookLabel(h){return textbookPathLabel(textbookPaths(h)[0])}
 function textbookLocation(){const [main='',sub='']=String(routeParam||'').split('/');return {main,sub,c:TEXTBOOK_CLASSES.find(c=>c[0]===main)}}
 function textbookTile(url,name,detail,count){
  return '<a class="textbook-folder" href="'+esc(url)+'"><span class="textbook-folder-icon" aria-hidden="true">▤</span><span class="textbook-folder-text"><strong>'+esc(name)+'</strong><small>'+esc(detail)+'</small></span><span class="textbook-folder-count">'+esc(count)+' <span aria-hidden="true">›</span></span></a>';
@@ -55,13 +55,13 @@ function textbookCards(list){
  return '<p class="textbook-result-count">'+list.length+' vị thuốc</p><div class="grid">'+list.map(h=>card(h,true)).join('')+'</div>'+(!list.length?'<div class="emptymsg">Chưa có vị thuốc phù hợp. Bà có thể thêm thuốc hoặc kiểm tra tài liệu đã đồng bộ.</div>':'');
 }
 function textbookResults(){
- const {main,sub,c}=textbookLocation(),pool=state.herbs.filter(h=>!libraryStudyOnly||bookStudyActive(h)),entries=pool.flatMap(h=>(h.book?.paths?.length&&!h.bookGroupOverride?h.book.paths:[textbookClass(h)]).map(path=>({h,path})));
+ const {main,sub,c}=textbookLocation(),pool=state.herbs.filter(h=>!libraryStudyOnly||bookStudyActive(h)),entries=pool.flatMap(h=>(textbookPaths(h)).map(path=>({h,path})));
  let scoped=entries.filter(x=>!main||x.path[0]===main).filter(x=>!sub||x.path[1]===sub);scoped=[...new Map(scoped.map(x=>[x.h.id,x])).values()];
  if(search.trim()){
   const q=norm(search);return textbookCards(scoped.filter(x=>norm([x.h.name,x.h.group,x.h.part,x.h.uses,x.h.mnemonic,x.h.scientific,x.h.book?.scientific,textbookLabel(x.h),TEXTBOOK_CLASSES.find(c=>c[0]===x.path[0])?.[1]].join(' ')).includes(q)).map(x=>x.h));
  }
  if(!main){
-  let folders=TEXTBOOK_CLASSES.map(c=>textbookTile(textbookURL(c[0]),c[1],'Bài '+c[2]+' · trang '+c[3]+(c[4].length?' · '+(c[4].length+(c[5]?.length||0)-(c[0]==='giai-bieu'?1:0))+' phân nhóm':''),entries.filter(x=>x.path[0]===c[0]).length+' vị'));
+  let folders=TEXTBOOK_CLASSES.map(c=>textbookTile(textbookURL(c[0]),c[1],'Bài '+c[2]+' · trang '+c[3]+(c[4].length?' · '+(c[4].length+(c[5]?.length||0)-(c[0]==='giai-bieu'?1:0))+' phân nhóm':''),new Set(entries.filter(x=>x.path[0]===c[0]).map(x=>x.h.id)).size+' vị'));
   let unknown=entries.filter(x=>x.path[0]==='chua-ro').length;
   if(unknown)folders.push(textbookTile(textbookURL('chua-ro'),'Chưa phân nhóm','Dữ liệu chưa đủ căn cứ để phân loại',unknown+' vị'));
   return '<div class="textbook-folders">'+folders.join('')+'</div>';
@@ -79,4 +79,40 @@ function textbookLibrary(){
  const {main,sub,c}=textbookLocation(),a=c?.[4].find(a=>a[0]===sub),heading=sub?(a?.[1]||'Chưa phân nhóm nhỏ'):main?(c?.[1]||'Chưa phân nhóm'):'Kho dược liệu';
  const crumb=main?'<div class="lesson-breadcrumb"><a href="#library">Kho dược liệu</a> / '+(sub?'<a href="'+textbookURL(main)+'">'+esc(c?.[1]||'Chưa phân nhóm')+'</a> / '+esc(heading):esc(heading))+'</div>':'';
  return crumb+title(esc(heading),main?(c?'Bài '+c[2]+' · Giáo trình Thuốc Y học cổ truyền · trang '+c[3]:'Các vị thuốc cần bổ sung phân loại.'):'Phân loại theo giáo trình Thuốc Y học cổ truyền, Tập 1 – Đại học Y Dược TP.HCM.')+'<div class="book-library-toggle"><button class="'+(!libraryStudyOnly?'primary':'secondary')+'" onclick="libraryStudyOnly=false;render()">Tất cả vị thuốc · '+state.herbs.length+'</button><button class="'+(libraryStudyOnly?'primary':'secondary')+'" onclick="libraryStudyOnly=true;render()">Đang học · '+state.herbs.filter(bookStudyActive).length+'</button></div><div class="toolbar textbook-toolbar"><input id="search" placeholder="'+(main?'Tìm trong nhóm này...':'Tìm bất kỳ vị thuốc hoặc nhóm thuốc...')+'" value="'+esc(search)+'" aria-label="Tìm thuốc"><button class="primary" onclick="editHerb()">＋ Thêm thuốc</button></div><div id="libresults"></div>';
+}
+
+/* A single classification source for every study mode; keep stored personal groups intact. */
+function textbookPaths(h){
+ const paths=h.book?.paths?.length&&!h.bookGroupOverride?h.book.paths:[textbookClass(h)];
+ return [...new Map(paths.map(([m,s])=>{const path=m==='giai-bieu'&&s==='phong-thap'?['tru-thap','khu-phong']:[m,s||''];return [path.join('/'),path]})).values()];
+}
+function textbookPathKey(path){return path[0]+(path[1]?'/'+path[1]:'')}
+function textbookMatches(h,key){if(!key)return true;return textbookPaths(h).some(p=>textbookPathKey(p)===key||p[0]===key)}
+function textbookPathLabel(path){
+ const [m,s]=Array.isArray(path)?path:String(path||'').split('/'),c=TEXTBOOK_CLASSES.find(x=>x[0]===m);
+ return s?(c?.[4].find(x=>x[0]===s)?.[1]||'Chưa phân nhóm nhỏ'):(c?.[1]||'Chưa phân nhóm');
+}
+function textbookFullLabel(h){
+ const [m,s]=textbookPaths(h)[0],main=textbookPathLabel([m,'']);
+ return s?main+' › '+textbookPathLabel([m,s]):main;
+}
+function textbookTree(herbs,includeEmpty=false){
+ const result=TEXTBOOK_CLASSES.map(c=>{
+  const key=c[0],items=herbs.filter(h=>textbookMatches(h,key)),children=c[4].filter(a=>!(key==='giai-bieu'&&a[0]==='phong-thap')).map(a=>({key:key+'/'+a[0],label:a[1],count:herbs.filter(h=>textbookMatches(h,key+'/'+a[0])).length}));
+  if(children.length){
+   const unknown=items.filter(h=>textbookMatches(h,key+'/chua-ro')).length;
+   if(unknown)children.push({key:key+'/chua-ro',label:'Chưa phân nhóm nhỏ',count:unknown});
+  }
+  return {key,label:c[1],count:items.length,children:includeEmpty?children:children.filter(x=>x.count)};
+ });
+ const unknown=herbs.filter(h=>textbookMatches(h,'chua-ro')).length;
+ if(unknown)result.push({key:'chua-ro',label:'Chưa phân nhóm',count:unknown,children:[]});
+ return result.filter(x=>includeEmpty||x.count);
+}
+function textbookRouteKey(g){
+ if(TEXTBOOK_CLASSES.some(c=>g===c[0]||g.startsWith(c[0]+'/'))||g==='chua-ro')return g;
+ const raw=String(g||'').toLowerCase().normalize('NFC').trim().replace(/^thuốc /,'');
+ const main=TEXTBOOK_CLASSES.find(c=>c[1].toLowerCase().replace(/^thuốc /,'')===raw);
+ if(main)return main[0];
+ return textbookPathKey(textbookClass({name:'',group:g}));
 }
