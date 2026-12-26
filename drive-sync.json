@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T09:08:40.313Z",
+  "updatedAt": "2026-12-26T05:13:35.206Z",
   "sources": [
     {
       "id": "1QSawF1R23hbF6VHQlLge_vvznnSw9-xGeFwm-lbASus",
@@ -21,6 +21,31 @@
       "id": "1v85tnq9PH2zq47VZjBe9RFYVXgkEL8_9",
       "title": "NHÓM BỔ DƯỠNG",
       "modifiedTime": "2026-12-25T08:46:33.317Z"
+    },
+    {
+      "id": "18rqh_k8Vet0OH8GnBSfLJp8H-tqcpTUF",
+      "title": "LỢI THỦY",
+      "modifiedTime": "2026-12-26T05:06:56.897Z"
+    },
+    {
+      "id": "111SDZILJRejVNoCB_qr1zkDu9S43aHi4",
+      "title": "GIẢI BIỂU - KHỬ HÀN",
+      "modifiedTime": "2026-12-23T09:05:48.727Z"
+    },
+    {
+      "id": "1NbnCa9onUf0dLBzi1hmAJuwd3JRVIV5w",
+      "title": "BÌNH CAN AN THẦN",
+      "modifiedTime": "2026-12-19T14:57:49.010Z"
+    },
+    {
+      "id": "1XAIr9rqFfhIkFN45vrQkVDTMZ3bHv35x",
+      "title": "HÓA ĐỜM - CHỈ KHÁI",
+      "modifiedTime": "2026-12-19T14:48:53.106Z"
+    },
+    {
+      "id": "1SUfwlaiHeTnLf7IsLHlHWjbTSUAOEOho",
+      "title": "THANH NHIỆT",
+      "modifiedTime": "2026-12-19T14:42:10.055Z"
     }
   ],
   "herbs": [
@@ -185,35 +210,52 @@
     },
     {
       "name": "Kim ngân hoa",
-      "source": "THANH NHIỆT",
+      "source": "THANH NHIỆT · Flashcard THANH NHIỆT",
       "part": "Nụ hoa",
       "recognition": "Hoa lúc đầu trắng, sau chuyển vàng",
-      "mnemonic": "Kim Ngân như tiền: ngọt, lạnh; cho tiền thấy vui (Tâm)."
+      "mnemonic": "Kim Ngân như tiền: ngọt, lạnh; cho tiền thấy vui (Tâm).",
+      "group": "Thanh nhiệt giải độc",
+      "images": [
+        "images/drive-sync/kim-ngan-hoa-99199ae67ced01f0.jpg"
+      ]
     },
     {
       "name": "Liên kiều",
-      "source": "THANH NHIỆT",
+      "source": "THANH NHIỆT · Flashcard THANH NHIỆT",
       "part": "Quả",
       "recognition": "Quả có hình dạng tách làm đôi",
-      "mnemonic": "Liên kiều như cây cầu, chữ Liên liên tưởng Tâm; cầu hình chữ Y liên tưởng Tam Tiêu."
+      "mnemonic": "Liên kiều như cây cầu, chữ Liên liên tưởng Tâm; cầu hình chữ Y liên tưởng Tam Tiêu.",
+      "group": "Thanh nhiệt giải độc",
+      "images": [
+        "images/drive-sync/lien-kieu-dc31f33545ee2585.jpg"
+      ]
     },
     {
       "name": "Diệp hạ châu",
-      "source": "THANH NHIỆT",
+      "source": "THANH NHIỆT · Flashcard THANH NHIỆT",
       "part": "Toàn thân",
       "taste": "Ngọt, mát",
       "meridian": "Can, Phế",
       "uses": "Thông huyết; lợi niệu",
-      "mnemonic": "Diệp xanh liên tưởng Can; châu trắng liên tưởng Phế."
+      "mnemonic": "Diệp xanh liên tưởng Can; châu trắng liên tưởng Phế.",
+      "group": "Thanh nhiệt giải độc",
+      "images": [
+        "images/drive-sync/diep-ha-chau-037e127255050003.jpg",
+        "images/drive-sync/diep-ha-chau-0040afe622c24f07.jpg"
+      ]
     },
     {
       "name": "Thổ phục linh",
-      "source": "THANH NHIỆT",
+      "source": "THANH NHIỆT · Flashcard THANH NHIỆT",
       "part": "Thân rễ",
       "taste": "Ngọt, nhạt, bình",
       "meridian": "Vị, Can",
       "uses": "Lợi gân cốt; lợi niệu; khử phong thấp",
-      "mnemonic": "Thổ là đất, gợi Vị; linh là dẫn nước dư thừa."
+      "mnemonic": "Thổ là đất, gợi Vị; linh là dẫn nước dư thừa.",
+      "group": "Thanh nhiệt giải độc",
+      "images": [
+        "images/drive-sync/tho-phuc-linh-0aa0998ed1517390.jpg"
+      ]
     },
     {
       "name": "Bách hợp",
@@ -269,6 +311,415 @@
       "source": "Flashcard NHÓM BỔ DƯỠNG",
       "images": [
         "images/drive-sync/thuc-dia-6a2051a0efce4aef.jpg"
+      ]
+    },
+    {
+      "name": "Bạch chỉ",
+      "group": "Tân ôn giải biểu",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/bach-chi-2c91f4bcf4977017.jpg"
+      ]
+    },
+    {
+      "name": "Cát căn",
+      "group": "Tân lương giải biểu",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/cat-can-915c44bd1bd4960f.jpg"
+      ]
+    },
+    {
+      "name": "Đại hồi",
+      "group": "Ôn trung khử hàn",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/dai-hoi-0941d745bb87caf6.jpg"
+      ]
+    },
+    {
+      "name": "Đạm trúc diệp",
+      "group": "Tân lương giải biểu",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/dam-truc-diep-dac48dda4fccf118.jpg"
+      ]
+    },
+    {
+      "name": "Đinh hương",
+      "group": "Ôn trung khử hàn",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/dinh-huong-d587b345e4136fae.jpg"
+      ]
+    },
+    {
+      "name": "Kinh giới",
+      "group": "Tân ôn giải biểu",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/kinh-gioi-36966b8261acb214.jpg"
+      ]
+    },
+    {
+      "name": "Ma hoàng",
+      "group": "Tân ôn giải biểu",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/ma-hoang-505ca597dd55a443.jpg"
+      ]
+    },
+    {
+      "name": "Mạn kinh tử",
+      "group": "Tân lương giải biểu",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/man-kinh-tu-d8d55efe4f4d5282.jpg"
+      ]
+    },
+    {
+      "name": "Ngưu bàng tử",
+      "group": "Tân lương giải biểu",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/nguu-bang-tu-4d6210cf0d9eee99.jpg"
+      ]
+    },
+    {
+      "name": "Nhục quế",
+      "group": "Hồi dương cứu nghịch",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/nhuc-que-c5e91e6702641326.jpg",
+        "images/drive-sync/nhuc-que-f89b02a306cd3d88.jpg"
+      ]
+    },
+    {
+      "name": "Phụ tử",
+      "group": "Hồi dương cứu nghịch",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/phu-tu-e8f4f9cf6998acc2.jpg"
+      ]
+    },
+    {
+      "name": "Quế chi",
+      "group": "Tân ôn giải biểu",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/que-chi-78c7be71870d7182.jpg"
+      ]
+    },
+    {
+      "name": "Sa nhân",
+      "group": "Ôn trung khử hàn",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/sa-nhan-4cc20709a87d6995.jpg"
+      ]
+    },
+    {
+      "name": "Tang diệp",
+      "group": "Tân lương giải biểu",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/tang-diep-f3c16494b95844e6.jpg"
+      ]
+    },
+    {
+      "name": "Tân di",
+      "group": "Tân ôn giải biểu",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/tan-di-0617d1659da3003f.jpg"
+      ]
+    },
+    {
+      "name": "Tế tân",
+      "group": "Tân ôn giải biểu",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/te-tan-e15c85ef2915d593.jpg"
+      ]
+    },
+    {
+      "name": "Thảo quả",
+      "group": "Ôn trung khử hàn",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/thao-qua-9f51bd9f191ce1bb.jpg"
+      ]
+    },
+    {
+      "name": "Thăng ma",
+      "group": "Tân lương giải biểu",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/thang-ma-ac2d54fc12082cc1.jpg"
+      ]
+    },
+    {
+      "name": "Thuyền thoái",
+      "group": "Tân lương giải biểu",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/thuyen-thoai-2b5173dfc076ff6d.jpg"
+      ]
+    },
+    {
+      "name": "Tía tô",
+      "group": "Tân ôn giải biểu",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/tia-to-4937041f92689839.jpg"
+      ]
+    },
+    {
+      "name": "Tiểu hồi",
+      "group": "Ôn trung khử hàn",
+      "source": "Flashcard GIẢI BIỂU - KHỬ HÀN",
+      "images": [
+        "images/drive-sync/tieu-hoi-92e0b55cb1b85522.jpg"
+      ]
+    },
+    {
+      "name": "Bạch tật lê",
+      "group": "Bình Can tức phong",
+      "source": "Flashcard BÌNH CAN AN THẦN",
+      "images": [
+        "images/drive-sync/bach-tat-le-8df53345371a913c.jpg"
+      ]
+    },
+    {
+      "name": "Câu đằng",
+      "group": "Bình Can tức phong",
+      "source": "Flashcard BÌNH CAN AN THẦN",
+      "images": [
+        "images/drive-sync/cau-dang-c86119f8be95f788.jpg"
+      ]
+    },
+    {
+      "name": "Lạc tiên",
+      "group": "Dưỡng Tâm an thần",
+      "source": "Flashcard BÌNH CAN AN THẦN",
+      "images": [
+        "images/drive-sync/lac-tien-f0f1e51277f26e36.jpg"
+      ]
+    },
+    {
+      "name": "Thảo quyết minh",
+      "group": "Dưỡng Tâm an thần",
+      "source": "Flashcard BÌNH CAN AN THẦN",
+      "images": [
+        "images/drive-sync/thao-quyet-minh-a874d4bdabf84c8f.jpg"
+      ]
+    },
+    {
+      "name": "Thiên ma",
+      "group": "Bình Can tức phong",
+      "source": "Flashcard BÌNH CAN AN THẦN",
+      "images": [
+        "images/drive-sync/thien-ma-7e415780dab1adf0.jpg"
+      ]
+    },
+    {
+      "name": "Vông nem",
+      "group": "Dưỡng Tâm an thần",
+      "source": "Flashcard BÌNH CAN AN THẦN",
+      "images": [
+        "images/drive-sync/vong-nem-8bf321349962039b.jpg"
+      ]
+    },
+    {
+      "name": "Bạch giới tử",
+      "group": "Ôn hóa đờm hàn",
+      "source": "Flashcard HÓA ĐỜM - CHỈ KHÁI",
+      "images": [
+        "images/drive-sync/bach-gioi-tu-f51d1dce36e9ead7.jpg"
+      ]
+    },
+    {
+      "name": "Bán hạ",
+      "group": "Ôn hóa đờm hàn",
+      "source": "Flashcard HÓA ĐỜM - CHỈ KHÁI",
+      "images": [
+        "images/drive-sync/ban-ha-01e69af4a29aebe6.jpg"
+      ]
+    },
+    {
+      "name": "Bối mẫu",
+      "group": "Thanh phế chỉ khái",
+      "source": "Flashcard HÓA ĐỜM - CHỈ KHÁI",
+      "images": [
+        "images/drive-sync/boi-mau-bf5d2b2727cdc666.jpg"
+      ]
+    },
+    {
+      "name": "Qua lâu nhân",
+      "group": "Hóa đờm nhiệt",
+      "source": "Flashcard HÓA ĐỜM - CHỈ KHÁI",
+      "images": [
+        "images/drive-sync/qua-lau-nhan-c9339736f8a2e154.jpg"
+      ]
+    },
+    {
+      "name": "Tang bì",
+      "group": "Thanh phế chỉ khái",
+      "source": "Flashcard HÓA ĐỜM - CHỈ KHÁI",
+      "images": [
+        "images/drive-sync/tang-bi-279b64702b047cfa.jpg"
+      ]
+    },
+    {
+      "name": "Trúc nhự",
+      "group": "Hóa đờm nhiệt",
+      "source": "Flashcard HÓA ĐỜM - CHỈ KHÁI",
+      "images": [
+        "images/drive-sync/truc-nhu-af702f46307f9b30.jpg"
+      ]
+    },
+    {
+      "name": "Bạch mao căn",
+      "group": "Thanh nhiệt lương huyết",
+      "source": "Flashcard THANH NHIỆT",
+      "images": [
+        "images/drive-sync/bach-mao-can-eacd1a2f98defd0e.jpg"
+      ]
+    },
+    {
+      "name": "Chi tử",
+      "group": "Thanh nhiệt giáng hỏa",
+      "source": "Flashcard THANH NHIỆT",
+      "images": [
+        "images/drive-sync/chi-tu-fb02e525fd523ad6.jpg"
+      ]
+    },
+    {
+      "name": "Cỏ mực",
+      "group": "Thanh nhiệt lương huyết",
+      "source": "Flashcard THANH NHIỆT",
+      "images": [
+        "images/drive-sync/co-muc-02a414200dbc6cc5.jpg"
+      ]
+    },
+    {
+      "name": "Địa cốt bì",
+      "group": "Thanh nhiệt lương huyết",
+      "source": "Flashcard THANH NHIỆT",
+      "images": [
+        "images/drive-sync/dia-cot-bi-160701669dff1b69.jpg"
+      ]
+    },
+    {
+      "name": "Hoàng bá",
+      "group": "Thanh nhiệt táo thấp",
+      "source": "Flashcard THANH NHIỆT",
+      "images": [
+        "images/drive-sync/hoang-ba-7ccc2c274484c772.jpg"
+      ]
+    },
+    {
+      "name": "Hoàng liên",
+      "group": "Thanh nhiệt táo thấp",
+      "source": "Flashcard THANH NHIỆT",
+      "images": [
+        "images/drive-sync/hoang-lien-7376ac22bdce6779.jpg"
+      ]
+    },
+    {
+      "name": "Long đởm thảo",
+      "group": "Thanh nhiệt táo thấp",
+      "source": "Flashcard THANH NHIỆT",
+      "images": [
+        "images/drive-sync/long-dom-thao-94bf382066f13700.jpg"
+      ]
+    },
+    {
+      "name": "Nhân trần",
+      "group": "Thanh nhiệt táo thấp",
+      "source": "Flashcard THANH NHIỆT",
+      "images": [
+        "images/drive-sync/nhan-tran-aeca57e908d764b4.jpg"
+      ]
+    },
+    {
+      "name": "Tri mẫu",
+      "group": "Thanh nhiệt giáng hỏa",
+      "source": "Flashcard THANH NHIỆT",
+      "images": [
+        "images/drive-sync/tri-mau-ae394a87a2c9eaf4.jpg"
+      ]
+    },
+    {
+      "name": "Bạch linh",
+      "group": "Lợi thủy",
+      "source": "Flashcard LỢI THỦY",
+      "images": [
+        "images/drive-sync/bach-linh-a836e9f2120a43bc.jpg"
+      ]
+    },
+    {
+      "name": "Đăng tâm thảo",
+      "group": "Lợi thủy",
+      "source": "Flashcard LỢI THỦY",
+      "images": [
+        "images/drive-sync/dang-tam-thao-d04b0dfd002bc500.jpg"
+      ]
+    },
+    {
+      "name": "Kim tiền thảo",
+      "group": "Lợi thủy",
+      "source": "Flashcard LỢI THỦY",
+      "images": [
+        "images/drive-sync/kim-tien-thao-eed784b317556ada.jpg"
+      ]
+    },
+    {
+      "name": "Râu bắp",
+      "group": "Lợi thủy",
+      "source": "Flashcard LỢI THỦY",
+      "images": [
+        "images/drive-sync/rau-bap-6c8bd9eba351b703.jpg"
+      ]
+    },
+    {
+      "name": "Thông thảo",
+      "group": "Lợi thủy",
+      "source": "Flashcard LỢI THỦY",
+      "images": [
+        "images/drive-sync/thong-thao-b43189b2920c055d.jpg"
+      ]
+    },
+    {
+      "name": "Trư linh",
+      "group": "Lợi thủy",
+      "source": "Flashcard LỢI THỦY",
+      "images": [
+        "images/drive-sync/tru-linh-f00e4c7b6099f45f.jpg"
+      ]
+    },
+    {
+      "name": "Tỳ giải",
+      "group": "Lợi thủy",
+      "source": "Flashcard LỢI THỦY",
+      "images": [
+        "images/drive-sync/ty-giai-e3ffcc8a93521258.jpg"
+      ]
+    },
+    {
+      "name": "Xa tiền tử",
+      "group": "Lợi thủy",
+      "source": "Flashcard LỢI THỦY",
+      "images": [
+        "images/drive-sync/xa-tien-tu-7bd135fc0114638b.jpg"
+      ]
+    },
+    {
+      "name": "Ý dĩ",
+      "group": "Lợi thủy",
+      "source": "Flashcard LỢI THỦY",
+      "images": [
+        "images/drive-sync/y-di-fe802aa85cd8864c.jpg"
       ]
     }
   ]
