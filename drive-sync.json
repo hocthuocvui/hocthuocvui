@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T05:13:35.206Z",
+  "updatedAt": "2026-12-26T08:03:35.623Z",
   "sources": [
     {
       "id": "1QSawF1R23hbF6VHQlLge_vvznnSw9-xGeFwm-lbASus",
@@ -46,6 +46,11 @@
       "id": "1SUfwlaiHeTnLf7IsLHlHWjbTSUAOEOho",
       "title": "THANH NHIỆT",
       "modifiedTime": "2026-12-19T14:42:10.055Z"
+    },
+    {
+      "id": "1k8yx0zSuptnKtaE4MkvXHafWZuhBOOjn",
+      "title": "LÝ KHÍ",
+      "modifiedTime": "2026-12-26T08:01:31.088Z"
     }
   ],
   "herbs": [
@@ -721,6 +726,48 @@
       "images": [
         "images/drive-sync/y-di-fe802aa85cd8864c.jpg"
       ]
+    },
+    {
+      "name": "Hương phụ",
+      "images": [
+        "images/drive-sync/huong-phu-b0821b4d3ce1db6e.jpg"
+      ],
+      "source": "Flashcard LÝ KHÍ"
+    },
+    {
+      "name": "Ô dược",
+      "images": [
+        "images/drive-sync/o-duoc-4d4e99d14287cd51.jpg"
+      ],
+      "source": "Flashcard LÝ KHÍ"
+    },
+    {
+      "name": "Chỉ xác",
+      "images": [
+        "images/drive-sync/chi-xac-66d4e07773f38a41.jpg"
+      ],
+      "source": "Flashcard LÝ KHÍ"
+    },
+    {
+      "name": "Chỉ thực",
+      "images": [
+        "images/drive-sync/chi-thuc-cbfba34ebe66f8a1.jpg"
+      ],
+      "source": "Flashcard LÝ KHÍ"
+    },
+    {
+      "name": "Thị đế",
+      "images": [
+        "images/drive-sync/thi-de-0281b0d28f482443.jpg"
+      ],
+      "source": "Flashcard LÝ KHÍ"
+    },
+    {
+      "name": "Hậu phác",
+      "images": [
+        "images/drive-sync/hau-phac-1b82fba0767269b5.jpg"
+      ],
+      "source": "Flashcard LÝ KHÍ"
     }
   ]
 }
