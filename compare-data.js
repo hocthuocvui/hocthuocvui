@@ -1,33 +1,661 @@
 // User-supplied study documents. Labeled photos are comparison-only, not exam photos.
-window.COMPARE_SOURCE={doc:'https://docs.google.com/document/d/12EXsEvtXadhRZ-JgA5ScRIx1lc9ewCs0J4oX1Rduzhs/edit',sheet:'https://docs.google.com/spreadsheets/d/1COL-uy-AOeduWrfpnESHtY5v4oHPj7tAu9fmrZlWerk/edit'};
+window.COMPARE_SOURCE={comparisonModifiedTime:"2026-12-29T07:53:53.200Z",doc:'https://docs.google.com/document/d/12EXsEvtXadhRZ-JgA5ScRIx1lc9ewCs0J4oX1Rduzhs/edit',sheet:'https://docs.google.com/spreadsheets/d/1COL-uy-AOeduWrfpnESHtY5v4oHPj7tAu9fmrZlWerk/edit'};
 window.COMPARE_PHOTOS={
-'Tang chi':[1],'Quế chi':[3],'Long đởm thảo':[2],'Mạn kinh tử':[4],'Phụ tử':[5],'Nhân trần':[6],'Sa nhân':[7],'Thảo quả':[8],'Ma hoàng':[9],'Thổ phục linh':[10],'Đinh hương':[12],'Hoàng liên':[13],'Thăng ma':[14],'Kinh giới':[15],'Tiểu hồi':[16],'Nhục quế':[17],'Liên kiều':[18],'Chi tử':[20],'Đạm trúc diệp':[21],'Tang diệp':[23],'Cát căn':[24],'Địa cốt bì':[25],'Hoàng bá':[27],'Tía tô':[28],'Bạch mao căn':[31],'Cỏ mực':[32],'Tri mẫu':[33],'Ngưu bàng tử':[34],'Bạch chỉ':[35],'Diệp hạ châu':[36]
+  "Tang chi": [
+    1
+  ],
+  "Quế chi": [
+    3
+  ],
+  "Long đởm thảo": [
+    2
+  ],
+  "Mạn kinh tử": [
+    4
+  ],
+  "Phụ tử": [
+    5
+  ],
+  "Nhân trần": [
+    6,
+    1045
+  ],
+  "Sa nhân": [
+    7
+  ],
+  "Thảo quả": [
+    8
+  ],
+  "Ma hoàng": [
+    9
+  ],
+  "Thổ phục linh": [
+    10
+  ],
+  "Đinh hương": [
+    12
+  ],
+  "Hoàng liên": [
+    13
+  ],
+  "Thăng ma": [
+    14
+  ],
+  "Kinh giới": [
+    15
+  ],
+  "Tiểu hồi": [
+    16
+  ],
+  "Nhục quế": [
+    17
+  ],
+  "Liên kiều": [
+    18
+  ],
+  "Chi tử": [
+    20
+  ],
+  "Đạm trúc diệp": [
+    21
+  ],
+  "Tang diệp": [
+    23
+  ],
+  "Cát căn": [
+    24
+  ],
+  "Địa cốt bì": [
+    25
+  ],
+  "Hoàng bá": [
+    27
+  ],
+  "Tía tô": [
+    28
+  ],
+  "Bạch mao căn": [
+    31
+  ],
+  "Cỏ mực": [
+    32,
+    1046
+  ],
+  "Tri mẫu": [
+    33
+  ],
+  "Ngưu bàng tử": [
+    34
+  ],
+  "Bạch chỉ": [
+    35
+  ],
+  "Diệp hạ châu": [
+    36
+  ],
+  "Thiên hoa phấn": [
+    1005
+  ],
+  "Hoài sơn": [
+    1006
+  ],
+  "Sa sâm": [
+    1007
+  ],
+  "Đương quy": [
+    1008
+  ],
+  "Ba kích": [
+    1011
+  ],
+  "Bạch thược": [
+    1012
+  ],
+  "Hoàng kỳ": [
+    1013
+  ],
+  "Hậu phác": [
+    1014
+  ],
+  "Khương hoạt": [
+    1016
+  ],
+  "Cẩu tích": [
+    1019
+  ],
+  "Tỳ giải": [
+    1020
+  ],
+  "Cốt toái bổ": [
+    1022
+  ],
+  "Bách hợp": [
+    1023
+  ],
+  "Thương truật": [
+    1029
+  ],
+  "Ngũ gia bì": [
+    1031
+  ],
+  "Tế tân": [
+    1035
+  ],
+  "Uy linh tiên": [
+    1036
+  ],
+  "Tang ký sinh": [
+    1043
+  ],
+  "Mắc cỡ": [
+    1044
+  ],
+  "Kim tiền thảo": [
+    1047
+  ],
+  "Hy thiêm": [
+    1048
+  ],
+  "Dâm dương hoắc": [
+    1050
+  ],
+  "Lá lốt": [
+    1051
+  ],
+  "Hoắc hương": [
+    1052
+  ],
+  "Phá cố chỉ": [
+    1059
+  ],
+  "Thỏ ty tử": [
+    1060
+  ],
+  "Xa tiền tử": [
+    1061
+  ],
+  "Ích trí nhân": [
+    1065
+  ],
+  "Câu kỷ tử": [
+    1066
+  ],
+  "Đỗ trọng": [
+    1073
+  ],
+  "Trư linh": [
+    1075
+  ],
+  "Thục địa": [
+    1076
+  ]
 };
 window.COMPARE_GROUPS=[
-{type:'shape',cat:'Cành non',names:['Quế chi','Tang chi'],photos:[3,1]},
-{type:'shape',cat:'Rễ',names:['Bạch chỉ','Cát căn'],photos:[35,24]},
-{type:'shape',cat:'Rễ',names:['Bạch mao căn','Ma hoàng'],photos:[31,9],note:'Tiêu đề tài liệu ghi “Mạch mao căn”, nhưng nhãn ảnh là Bạch mao căn.'},
-{type:'shape',cat:'Rễ',names:['Thổ phục linh'],photos:[10]},
-{type:'shape',cat:'Rễ',names:['Thăng ma','Ô dược'],photos:[14,29],note:'Ảnh đối chiếu có chú thích Thăng ma và Ô dược.'},
-{type:'shape',cat:'Rễ',names:['Phụ tử'],photos:[5]},
-{type:'shape',cat:'Rễ',names:['Tri mẫu'],photos:[33]},
-{type:'shape',cat:'Rễ',names:['Hoàng liên'],photos:[13]},
-{type:'shape',cat:'Rễ',names:['Long đởm thảo'],photos:[2]},
-{type:'shape',cat:'Lá và hoa',names:['Kinh giới','Tía tô','Diệp hạ châu','Nhân trần','Cỏ mực'],photos:[15,28,36,11,6,32]},
-{type:'shape',cat:'Lá và hoa',names:['Tang diệp','Lá lốt','Hy thiêm','Hoắc hương'],photos:[23,19,26]},
-{type:'shape',cat:'Lá và hoa',names:['Đạm trúc diệp'],photos:[21,26,19]},
-{type:'shape',cat:'Quả',names:['Ngưu bàng tử','Mạn kinh tử','Tiểu hồi'],photos:[4,34,16],note:'Tiêu đề ghi “Quả tiểu”, nhãn ảnh xác nhận Tiểu hồi.'},
-{type:'shape',cat:'Quả',names:['Xa tiền tử','Thảo quyết minh','Qua lâu nhân','Ké đầu ngựa'],photos:[22],note:'Hình minh họa trong tài liệu còn có Ngưu bàng tử và Mạn kinh tử; Quyết minh tử được đối chiếu với mục Thảo quyết minh trong kho.'},
-{type:'shape',cat:'Quả',names:['Thảo quả','Sa nhân','Liên kiều','Chi tử'],photos:[8,7,18,20],note:'Tiêu đề ghi Thảo quả – Sa nhân; hai ảnh tiếp theo có nhãn Liên kiều và Chi tử nên được hiển thị để đối chiếu cùng.'},
-{type:'shape',cat:'Vỏ',names:['Nhục quế','Địa cốt bì'],photos:[30,17,25]},
-{type:'shape',cat:'Mẫu màu vàng',names:['Hoàng bá'],photos:[27]},
-{type:'shape',cat:'Mẫu màu vàng',names:['Đinh hương'],photos:[12],note:'Đặt trong mục “Vàng” theo tài liệu của Ngọc.'},
-{type:'name',cat:'Tang và Diệp',names:['Tang chi','Tang ký sinh','Tang diệp','Đạm trúc diệp']},
-{type:'name',cat:'Khương',names:['Khương hoạt','Khương hoàng']},
-{type:'name',cat:'Bạch',names:['Bạch tật lê','Bạch chỉ']},
-{type:'name',cat:'Ma',names:['Ma hoàng','Thăng ma']},
-{type:'part',cat:'Rễ và thân rễ',names:['Khương hoạt','Uy linh tiên','Tế tân']},
-{type:'part',cat:'Toàn cây bỏ rễ',names:['Đạm trúc diệp']}
+  {
+    "type": "shape",
+    "cat": "Cành non",
+    "names": [
+      "Quế chi",
+      "Tang chi"
+    ],
+    "photos": [
+      3,
+      1
+    ]
+  },
+  {
+    "type": "shape",
+    "cat": "Rễ",
+    "names": [
+      "Bạch chỉ",
+      "Cát căn",
+      "Thiên hoa phấn",
+      "Hoài sơn"
+    ],
+    "photos": [
+      35,
+      24,
+      1005,
+      1006
+    ]
+  },
+  {
+    "type": "shape",
+    "cat": "Rễ",
+    "names": [
+      "Bạch mao căn",
+      "Ma hoàng"
+    ],
+    "photos": [
+      31,
+      9
+    ],
+    "note": "Tiêu đề tài liệu ghi “Mạch mao căn”, nhưng nhãn ảnh là Bạch mao căn."
+  },
+  {
+    "type": "shape",
+    "cat": "Rễ",
+    "names": [
+      "Thổ phục linh"
+    ],
+    "photos": [
+      10
+    ]
+  },
+  {
+    "type": "shape",
+    "cat": "Rễ",
+    "names": [
+      "Thăng ma",
+      "Ô dược"
+    ],
+    "photos": [
+      14,
+      29
+    ],
+    "note": "Ảnh đối chiếu có chú thích Thăng ma và Ô dược."
+  },
+  {
+    "type": "shape",
+    "cat": "Rễ",
+    "names": [
+      "Phụ tử"
+    ],
+    "photos": [
+      5
+    ]
+  },
+  {
+    "type": "shape",
+    "cat": "Rễ",
+    "names": [
+      "Tri mẫu",
+      "Cẩu tích"
+    ],
+    "photos": [
+      33,
+      1019
+    ]
+  },
+  {
+    "type": "shape",
+    "cat": "Rễ",
+    "names": [
+      "Hoàng liên"
+    ],
+    "photos": [
+      13
+    ]
+  },
+  {
+    "type": "shape",
+    "cat": "Rễ",
+    "names": [
+      "Long đởm thảo",
+      "Tế tân",
+      "Uy linh tiên"
+    ],
+    "photos": [
+      2,
+      1035,
+      1036
+    ]
+  },
+  {
+    "type": "shape",
+    "cat": "Lá và hoa",
+    "names": [
+      "Kinh giới",
+      "Tía tô",
+      "Diệp hạ châu",
+      "Nhân trần",
+      "Cỏ mực"
+    ],
+    "photos": [
+      15,
+      28,
+      36,
+      11,
+      6,
+      32,
+      1045,
+      1046
+    ]
+  },
+  {
+    "type": "shape",
+    "cat": "Lá và hoa",
+    "names": [
+      "Tang diệp",
+      "Lá lốt",
+      "Hy thiêm",
+      "Hoắc hương",
+      "Dâm dương hoắc"
+    ],
+    "photos": [
+      23,
+      19,
+      26,
+      1048,
+      1050,
+      1051,
+      1052
+    ]
+  },
+  {
+    "type": "shape",
+    "cat": "Lá và hoa",
+    "names": [
+      "Đạm trúc diệp"
+    ],
+    "photos": [
+      21,
+      26,
+      19
+    ]
+  },
+  {
+    "type": "shape",
+    "cat": "Quả",
+    "names": [
+      "Ngưu bàng tử",
+      "Mạn kinh tử",
+      "Tiểu hồi",
+      "Phá cố chỉ",
+      "Thỏ ty tử"
+    ],
+    "photos": [
+      4,
+      34,
+      16,
+      1059,
+      1060
+    ],
+    "note": "Tiêu đề ghi “Quả tiểu”, nhãn ảnh xác nhận Tiểu hồi. Ảnh Phá cố chỉ và Thỏ ty tử có nhãn rõ trong tài liệu cập nhật."
+  },
+  {
+    "type": "shape",
+    "cat": "Quả",
+    "names": [
+      "Xa tiền tử",
+      "Thảo quyết minh",
+      "Qua lâu nhân",
+      "Ké đầu ngựa"
+    ],
+    "photos": [
+      22,
+      1061
+    ],
+    "note": "Hình minh họa trong tài liệu còn có Ngưu bàng tử và Mạn kinh tử; Quyết minh tử được đối chiếu với mục Thảo quyết minh trong kho."
+  },
+  {
+    "type": "shape",
+    "cat": "Quả",
+    "names": [
+      "Thảo quả",
+      "Sa nhân",
+      "Liên kiều",
+      "Chi tử"
+    ],
+    "photos": [
+      8,
+      7,
+      18,
+      20
+    ],
+    "note": "Tiêu đề ghi Thảo quả – Sa nhân; hai ảnh tiếp theo có nhãn Liên kiều và Chi tử nên được hiển thị để đối chiếu cùng."
+  },
+  {
+    "type": "shape",
+    "cat": "Vỏ",
+    "names": [
+      "Nhục quế",
+      "Địa cốt bì"
+    ],
+    "photos": [
+      30,
+      17,
+      25
+    ]
+  },
+  {
+    "type": "shape",
+    "cat": "Mẫu màu vàng",
+    "names": [
+      "Hoàng bá",
+      "Đỗ trọng"
+    ],
+    "photos": [
+      27,
+      1073
+    ],
+    "note": "Nhóm đối chiếu màu và mặt cắt theo tài liệu."
+  },
+  {
+    "type": "shape",
+    "cat": "Mẫu màu vàng",
+    "names": [
+      "Đinh hương"
+    ],
+    "photos": [
+      12
+    ],
+    "note": "Đặt trong mục “Vàng” theo tài liệu của Ngọc."
+  },
+  {
+    "type": "shape",
+    "cat": "Rễ",
+    "names": [
+      "Sa sâm",
+      "Đương quy"
+    ],
+    "photos": [
+      1007,
+      1008
+    ]
+  },
+  {
+    "type": "shape",
+    "cat": "Rễ",
+    "names": [
+      "Ba kích",
+      "Bạch thược",
+      "Hoàng kỳ",
+      "Hậu phác"
+    ],
+    "photos": [
+      1011,
+      1012,
+      1013,
+      1014
+    ],
+    "note": "Hậu phác là mẫu vỏ thân được đặt cạnh các mẫu rễ để so sánh hình dáng."
+  },
+  {
+    "type": "shape",
+    "cat": "Rễ",
+    "names": [
+      "Thổ phục linh",
+      "Cẩu tích",
+      "Ô dược",
+      "Tỳ giải",
+      "Khương hoạt",
+      "Thăng ma"
+    ],
+    "photos": [
+      1016,
+      10,
+      29,
+      1019,
+      1020
+    ],
+    "note": "Tên mẫu được đối chiếu với nhãn ảnh."
+  },
+  {
+    "type": "shape",
+    "cat": "Rễ",
+    "names": [
+      "Tỳ giải",
+      "Ô dược",
+      "Hậu phác",
+      "Thổ phục linh",
+      "Thiên niên kiện",
+      "Thiên ma"
+    ],
+    "photos": [
+      1015
+    ],
+    "note": "Ảnh tổng hợp sáu mẫu có nhãn, chỉ dùng để so sánh."
+  },
+  {
+    "type": "shape",
+    "cat": "Rễ",
+    "names": [
+      "Thăng ma",
+      "Cốt toái bổ",
+      "Bách hợp"
+    ],
+    "photos": [
+      14,
+      1022,
+      1023
+    ],
+    "note": "Các mẫu thân rễ và thân hành được đặt cạnh nhau trong tài liệu."
+  },
+  {
+    "type": "shape",
+    "cat": "Rễ",
+    "names": [
+      "Khương hoạt",
+      "Thương truật"
+    ],
+    "photos": [
+      1016,
+      1029
+    ]
+  },
+  {
+    "type": "shape",
+    "cat": "Rễ",
+    "names": [
+      "Ngọc trúc",
+      "Thiên ma"
+    ],
+    "photos": [
+      1030
+    ],
+    "note": "Ảnh đối chiếu hai túi mẫu có nhãn."
+  },
+  {
+    "type": "shape",
+    "cat": "Vỏ",
+    "names": [
+      "Ngũ gia bì",
+      "Địa cốt bì"
+    ],
+    "photos": [
+      1031,
+      25,
+      1033
+    ],
+    "note": "So sánh vỏ thân và vỏ rễ theo nhãn ảnh."
+  },
+  {
+    "type": "shape",
+    "cat": "Lá và hoa",
+    "names": [
+      "Kim tiền thảo",
+      "Hy thiêm",
+      "Tang ký sinh",
+      "Mắc cỡ"
+    ],
+    "photos": [
+      1047,
+      1048,
+      1043,
+      1044
+    ],
+    "note": "Các mẫu có nhãn trong phần Lá và hoa; dùng để so sánh hình dáng."
+  },
+  {
+    "type": "shape",
+    "cat": "Quả",
+    "names": [
+      "Thảo quả",
+      "Sa nhân",
+      "Ích trí nhân",
+      "Câu kỷ tử"
+    ],
+    "photos": [
+      8,
+      7,
+      1065,
+      1066
+    ]
+  },
+  {
+    "type": "shape",
+    "cat": "Nấm",
+    "names": [
+      "Trư linh",
+      "Thục địa"
+    ],
+    "photos": [
+      1075,
+      1076
+    ],
+    "note": "Theo mục Nấm của tài liệu; chỉ đối chiếu hình dạng mẫu, không xếp Thục địa vào nhóm nấm."
+  },
+  {
+    "type": "name",
+    "cat": "Tang và Diệp",
+    "names": [
+      "Tang chi",
+      "Tang ký sinh",
+      "Tang diệp",
+      "Đạm trúc diệp"
+    ]
+  },
+  {
+    "type": "name",
+    "cat": "Khương",
+    "names": [
+      "Khương hoạt",
+      "Khương hoàng"
+    ]
+  },
+  {
+    "type": "name",
+    "cat": "Bạch",
+    "names": [
+      "Bạch tật lê",
+      "Bạch chỉ"
+    ]
+  },
+  {
+    "type": "name",
+    "cat": "Ma",
+    "names": [
+      "Ma hoàng",
+      "Thăng ma"
+    ]
+  },
+  {
+    "type": "part",
+    "cat": "Rễ và thân rễ",
+    "names": [
+      "Khương hoạt",
+      "Uy linh tiên",
+      "Tế tân"
+    ]
+  },
+  {
+    "type": "part",
+    "cat": "Toàn cây bỏ rễ",
+    "names": [
+      "Đạm trúc diệp"
+    ]
+  }
 ];
 window.COMPARE_NOTES={
 'Tang chi':{group:'Khu phong trừ thấp',part:'Cành non',uses:'Thông lợi khớp, lợi thủy',taste:'Đắng bình',meridian:'Can'},
@@ -65,7 +693,7 @@ window.COMPARE_VISUAL={
 'Bạch mao căn':'Các đoạn dài mảnh, màu vàng nâu nhạt, có vệt dọc; mẫu thô và dài hơn bó Ma hoàng.',
 'Ma hoàng':'Nhiều đoạn thân nhỏ, mảnh, màu nâu xám trong túi; nhìn như một bó sợi ngắn.',
 'Thăng ma':'Ảnh túi có các mảnh dài sẫm màu, ảnh đối chiếu thêm các mặt cắt lớn có vân. Xem ảnh có mũi tên chú thích.',
-'Ô dược':'Dựa vào mũi tên “Ô dược” trong ảnh đối chiếu với Thăng ma; chưa có ảnh riêng.',
+'Ô dược':'Ảnh có mũi tên “Ô dược” giúp đối chiếu với Thăng ma; ảnh mẫu riêng có trong kho nhận diện.',
 'Thổ phục linh':'Các miếng dày, nâu vàng, kích thước và hình dáng không đều.',
 'Phụ tử':'Miếng củ màu nâu đen, hình dạng bất định, mặt ngoài nhăn.',
 'Tri mẫu':'Miếng thân rễ nâu sẫm, hình dạng không đều, có các vùng sáng hơn ở mặt cắt.',
