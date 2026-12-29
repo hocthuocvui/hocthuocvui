@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T08:03:35.623Z",
+  "updatedAt": "2026-12-29T08:05:07.520Z",
   "sources": [
     {
       "id": "1QSawF1R23hbF6VHQlLge_vvznnSw9-xGeFwm-lbASus",
@@ -51,6 +51,11 @@
       "id": "1k8yx0zSuptnKtaE4MkvXHafWZuhBOOjn",
       "title": "LÝ KHÍ",
       "modifiedTime": "2026-12-26T08:01:31.088Z"
+    },
+    {
+      "id": "18lnouJcAikTs6cZzOOGh7AEHFbPVF_KB",
+      "title": "TRỪ THẤP",
+      "modifiedTime": "2026-12-29T08:00:44.101Z"
     }
   ],
   "herbs": [
@@ -768,6 +773,104 @@
         "images/drive-sync/hau-phac-1b82fba0767269b5.jpg"
       ],
       "source": "Flashcard LÝ KHÍ"
+    },
+    {
+      "name": "Hy thiêm",
+      "images": [
+        "images/drive-sync/hy-thiem-35069cfd76475839.jpg"
+      ],
+      "source": "Flashcard TRỪ THẤP"
+    },
+    {
+      "name": "Ké đầu ngựa",
+      "images": [
+        "images/drive-sync/ke-dau-ngua-d5a0017896814202.jpg"
+      ],
+      "source": "Flashcard TRỪ THẤP"
+    },
+    {
+      "name": "Uy linh tiên",
+      "images": [
+        "images/drive-sync/uy-linh-tien-6a50c9348b9a0d51.jpg"
+      ],
+      "source": "Flashcard TRỪ THẤP"
+    },
+    {
+      "name": "Tang chi",
+      "images": [
+        "images/drive-sync/tang-chi-3085fafd2aecaa3f.jpg"
+      ],
+      "source": "Flashcard TRỪ THẤP"
+    },
+    {
+      "name": "Tang ký sinh",
+      "images": [
+        "images/drive-sync/tang-ky-sinh-10080c6158312b6a.jpg"
+      ],
+      "source": "Flashcard TRỪ THẤP"
+    },
+    {
+      "name": "Tần giao",
+      "images": [
+        "images/drive-sync/tan-giao-2273d2c8b9341ad9.jpg"
+      ],
+      "source": "Flashcard TRỪ THẤP"
+    },
+    {
+      "name": "Thiên niên kiện",
+      "images": [
+        "images/drive-sync/thien-nien-kien-4533f3fca37a2c36.jpg"
+      ],
+      "source": "Flashcard TRỪ THẤP"
+    },
+    {
+      "name": "Mắc cỡ",
+      "images": [
+        "images/drive-sync/mac-co-2281c0925c3d4beb.jpg"
+      ],
+      "source": "Flashcard TRỪ THẤP"
+    },
+    {
+      "name": "Lá lốt",
+      "images": [
+        "images/drive-sync/la-lot-8b4f0a197bb2b0d3.jpg"
+      ],
+      "source": "Flashcard TRỪ THẤP"
+    },
+    {
+      "name": "Mã tiền",
+      "images": [
+        "images/drive-sync/ma-tien-35ae1013e8a7a3ce.jpg"
+      ],
+      "source": "Flashcard TRỪ THẤP"
+    },
+    {
+      "name": "Khương hoạt",
+      "images": [
+        "images/drive-sync/khuong-hoat-02784fa592a17b91.jpg"
+      ],
+      "source": "Flashcard TRỪ THẤP"
+    },
+    {
+      "name": "Ngũ gia bì",
+      "images": [
+        "images/drive-sync/ngu-gia-bi-1d841eb76df47440.jpg"
+      ],
+      "source": "Flashcard TRỪ THẤP"
+    },
+    {
+      "name": "Hoắc hương",
+      "images": [
+        "images/drive-sync/hoac-huong-ac029cceff272123.jpg"
+      ],
+      "source": "Flashcard TRỪ THẤP"
+    },
+    {
+      "name": "Thương truật",
+      "images": [
+        "images/drive-sync/thuong-truat-d889d4d2ba0f5a72.jpg"
+      ],
+      "source": "Flashcard TRỪ THẤP"
     }
   ]
 }
