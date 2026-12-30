@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T08:05:07.520Z",
+  "updatedAt": "2026-12-30T16:05:19.334Z",
   "sources": [
     {
       "id": "1QSawF1R23hbF6VHQlLge_vvznnSw9-xGeFwm-lbASus",
@@ -56,6 +56,11 @@
       "id": "18lnouJcAikTs6cZzOOGh7AEHFbPVF_KB",
       "title": "TRỪ THẤP",
       "modifiedTime": "2026-12-29T08:00:44.101Z"
+    },
+    {
+      "id": "1KJSv-Nf1eFTBqN00KmpIfx-sYpkqK1UL",
+      "title": "THUỐC NAM",
+      "modifiedTime": "2026-12-30T15:58:31.763Z"
     }
   ],
   "herbs": [
@@ -871,6 +876,296 @@
         "images/drive-sync/thuong-truat-d889d4d2ba0f5a72.jpg"
       ],
       "source": "Flashcard TRỪ THẤP"
+    },
+    {
+      "name": "Bá bệnh",
+      "images": [
+        "images/drive-sync/ba-benh-3299ed2a80db9669.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/ba-benh-3299ed2a80db9669.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Cà gai leo",
+      "images": [
+        "images/drive-sync/ca-gai-leo-889872d0310820fe.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/ca-gai-leo-889872d0310820fe.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Dây đau xương",
+      "images": [
+        "images/drive-sync/day-dau-xuong-6cf53f358b7ad32c.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/day-dau-xuong-6cf53f358b7ad32c.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Trâu cổ",
+      "images": [
+        "images/drive-sync/trau-co-e5a77f90f1de1c0b.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/trau-co-e5a77f90f1de1c0b.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Bìm bịp",
+      "images": [
+        "images/drive-sync/bim-bip-7e386f79eb21ad8f.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/bim-bip-7e386f79eb21ad8f.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Mơ lông",
+      "images": [
+        "images/drive-sync/mo-long-8f2b71bdf8b78677.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/mo-long-8f2b71bdf8b78677.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Lá ổi",
+      "images": [
+        "images/drive-sync/la-oi-b7b6d28c9aa71c18.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/la-oi-b7b6d28c9aa71c18.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Đinh lăng",
+      "images": [
+        "images/drive-sync/dinh-lang-42ed9ecd1c049066.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/dinh-lang-42ed9ecd1c049066.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Actiso",
+      "images": [
+        "images/drive-sync/actiso-99b6ffc6425c5096.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/actiso-99b6ffc6425c5096.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Cỏ mần trầu",
+      "images": [
+        "images/drive-sync/co-man-trau-fef9547832c83f26.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/co-man-trau-fef9547832c83f26.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Cối xay",
+      "images": [
+        "images/drive-sync/coi-xay-a63222b4e53ff1c8.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/coi-xay-a63222b4e53ff1c8.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Gai bồ kết",
+      "images": [
+        "images/drive-sync/gai-bo-ket-c16c162b6fc3a377.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/gai-bo-ket-c16c162b6fc3a377.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Sả",
+      "images": [
+        "images/drive-sync/sa-74b2eec16f5e5645.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/sa-74b2eec16f5e5645.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Củ nâu",
+      "images": [
+        "images/drive-sync/cu-nau-4bee62d0585610e3.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/cu-nau-4bee62d0585610e3.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Nhàu",
+      "images": [
+        "images/drive-sync/nhau-dc8d3b2debd66971.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/nhau-dc8d3b2debd66971.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Đại",
+      "images": [
+        "images/drive-sync/dai-ae165704e7b0c50f.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/dai-ae165704e7b0c50f.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Rau má",
+      "images": [
+        "images/drive-sync/rau-ma-ac771492c3acb53a.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/rau-ma-ac771492c3acb53a.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Lá hẹ",
+      "images": [
+        "images/drive-sync/la-he-0811296ec682636d.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/la-he-0811296ec682636d.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Tâm sen",
+      "images": [
+        "images/drive-sync/tam-sen-82e07526ed289c83.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/tam-sen-82e07526ed289c83.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Lá húng cây",
+      "images": [
+        "images/drive-sync/la-hung-cay-ccf57274f33a74b5.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/la-hung-cay-ccf57274f33a74b5.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Thuốc dòi",
+      "images": [
+        "images/drive-sync/thuoc-doi-f830cfc1082cd6fe.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/thuoc-doi-f830cfc1082cd6fe.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Lá chanh",
+      "images": [
+        "images/drive-sync/la-chanh-d97a27c18fd17360.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/la-chanh-d97a27c18fd17360.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Đơn mặt trời",
+      "images": [
+        "images/drive-sync/don-mat-troi-ef6a0a79bd3e019f.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/don-mat-troi-ef6a0a79bd3e019f.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Lức",
+      "images": [
+        "images/drive-sync/luc-1c0b3d56d10d4c6b.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/luc-1c0b3d56d10d4c6b.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Lá tre",
+      "images": [
+        "images/drive-sync/la-tre-f7ef69c8fc248327.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/la-tre-f7ef69c8fc248327.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Bưởi",
+      "images": [
+        "images/drive-sync/buoi-b7c97d190a5d4303.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/buoi-b7c97d190a5d4303.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Ngũ trảo",
+      "images": [
+        "images/drive-sync/ngu-trao-7049323fabfcccfd.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/ngu-trao-7049323fabfcccfd.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Gấc",
+      "images": [
+        "images/drive-sync/gac-f1e704461861aa31.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/gac-f1e704461861aa31.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
+    },
+    {
+      "name": "Lá sen",
+      "images": [
+        "images/drive-sync/la-sen-12474f8a6811e352.jpg"
+      ],
+      "namImages": [
+        "images/drive-sync/la-sen-12474f8a6811e352.jpg"
+      ],
+      "source": "Flashcard THUỐC NAM"
     }
   ]
 }

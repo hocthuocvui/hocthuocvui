@@ -87,8 +87,10 @@ function textbookPaths(h){
  return [...new Map(paths.map(([m,s])=>{const path=m==='giai-bieu'&&s==='phong-thap'?['tru-thap','khu-phong']:[m,s||''];return [path.join('/'),path]})).values()];
 }
 function textbookPathKey(path){return path[0]+(path[1]?'/'+path[1]:'')}
-function textbookMatches(h,key){if(!key)return true;return textbookPaths(h).some(p=>textbookPathKey(p)===key||p[0]===key)}
+function namDeckImages(h){return Array.isArray(h.namImages)?h.namImages.filter(src=>h.images?.includes(src)):[]}
+function textbookMatches(h,key){if(!key)return true;if(key==='deck-thuoc-nam')return namDeckImages(h).length>0;return textbookPaths(h).some(p=>textbookPathKey(p)===key||p[0]===key)}
 function textbookPathLabel(path){
+ if(path==='deck-thuoc-nam'||Array.isArray(path)&&path[0]==='deck-thuoc-nam')return 'Thuốc Nam (bộ flashcard)';
  const [m,s]=Array.isArray(path)?path:String(path||'').split('/'),c=TEXTBOOK_CLASSES.find(x=>x[0]===m);
  return s?(c?.[4].find(x=>x[0]===s)?.[1]||'Chưa phân nhóm nhỏ'):(c?.[1]||'Chưa phân nhóm');
 }

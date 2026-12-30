@@ -5,7 +5,7 @@ const driveSyncFields=['group','part','taste','meridian','uses','recognition','m
 function driveSyncMerge(data,payload){
   if(payload.version!==1||!Array.isArray(payload.herbs)||typeof payload.updatedAt!=='string'||!Number.isFinite(Date.parse(payload.updatedAt)))throw Error('Dữ liệu đồng bộ không hợp lệ');
   const meta=data.driveSync??={applied:{},revision:'',conflicts:[]};
-  if(meta.revision===payload.updatedAt)return false;
+  if(meta.revision===payload.updatedAt&&meta.namDeckSchema===1)return false;
   if(meta.revision&&Date.parse(meta.revision)>Date.parse(payload.updatedAt))return false;
   const conflicts=[], seen=new Set();
   let added=0,changed=0,photosAdded=0;
@@ -43,13 +43,14 @@ function driveSyncMerge(data,payload){
       }
       previous.images=[...prior];
     }
+    if(Array.isArray(row.namImages)){const names=row.namImages.filter(src=>typeof src==='string'&&/^images\/drive-sync\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp)$/i.test(src)&&h.images?.includes(src));h.namImages=[...new Set([...(h.namImages||[]),...names])];}
     if(h.studyEnabled===false&&h.images?.length&&Array.isArray(row.images)&&row.images.length)h.studyEnabled=true;
     if(touched&&typeof row.source==='string'&&row.source.trim()){
       const label='Ghi chú học tập Drive: '+row.source.trim();
       if(!String(h.source??'').split('\n').includes(label))h.source=[h.source,label].filter(Boolean).join('\n');
     }
   }
-  Object.assign(meta,{revision:payload.updatedAt,conflicts,added,changed,photosAdded});
+  Object.assign(meta,{revision:payload.updatedAt,namDeckSchema:1,conflicts,added,changed,photosAdded});
   return true;
 }
 async function driveSyncRefresh(manual=false){
@@ -61,7 +62,7 @@ async function driveSyncRefresh(manual=false){
     const payload=await res.json();
     const updated=driveSyncMerge(state,payload);
     if(updated)await save();
-    if(['home','library','settings','thuoc'].includes(page)&&!session&&!document.querySelector('dialog[open]'))render();
+    if((['home','library','settings','thuoc','flash','recognize','theory'].includes(page)||page==='station'&&!stationRun)&&!session&&!document.querySelector('dialog[open]'))render();
     if(manual)toast(updated?'Đã kiểm tra và cập nhật kho thuốc.':'Đang dùng dữ liệu mới nhất đã tải.');
   }catch(e){driveSyncError='Chưa nhận được bản cập nhật. Dữ liệu đã lưu vẫn được giữ nguyên.';if(manual){toast(driveSyncError);if(page==='settings')render();}}
   finally{driveSyncBusy=false;}
